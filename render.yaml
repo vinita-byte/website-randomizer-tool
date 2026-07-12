@@ -12,4 +12,4 @@ services:
     healthCheckPath: /health
     envVars:
       - key: ALLOWED_ORIGINS
-        sync: false # set to your Vercel frontend URL after it deploys
+        value: https://website-randomizer-tool.vercel.app
